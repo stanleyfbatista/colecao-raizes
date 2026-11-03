@@ -1,0 +1,38 @@
+{% comment %}Vitrine de produtos separados. O acesso continua validado pela Kiwify; nenhum download é incluído neste tema.{% endcomment %}
+<section class="rk-products" aria-labelledby="rk-products-title">
+  <header class="rk-library-heading"><div><p class="rk-library-eyebrow">CONTINUE CULTIVANDO</p><h2 id="rk-products-title" class="kiwi-section__title">Mais para a sua prática.</h2></div><p class="rk-section-description">Complementos para o seu momento. <br>Escolha o próximo passo.</p></header>
+  <div class="rk-products-row" role="region" aria-label="Outros produtos de Beatriz Jardim" tabindex="0">
+  {% assign rk_product_ids = '7f2a51d2-ef29-4b12-b5d2-83dbf2e5c104,32ae0f5e-d0dc-4f72-8d95-b0134f4404c1' | split: ',' %}
+  {% for rk_product_id in rk_product_ids %}
+    {% assign rk_product = all_courses[rk_product_id] %}
+    {% assign rk_owned = false %}
+    {% if rk_product.user_data.visible == true and rk_product.user_data.expired != true %}{% assign rk_owned = true %}{% endif %}
+    {% if forloop.first %}
+      {% assign rk_variant = 'messages' %}{% assign rk_price = '27' %}{% assign rk_url = section.settings.messages_url %}
+    {% else %}
+      {% assign rk_variant = 'practice' %}{% assign rk_price = '47' %}{% assign rk_url = section.settings.practice_url %}
+    {% endif %}
+    {% assign rk_tag = 'div' %}{% if rk_owned or rk_url != blank %}{% assign rk_tag = 'a' %}{% endif %}
+    <article class="rk-product">
+      <{{ rk_tag }} class="rk-product-link" {% if rk_owned %}href="/{{ rk_product_id }}" data-kiwi-router-link="/{{ rk_product_id }}"{% elsif rk_url != blank %}href="{{ rk_url | escape }}" target="_blank" rel="noopener"{% endif %}>
+        <div class="rk-product-poster rk-product-poster--{{ rk_variant }}">
+          <span class="rk-product-brand" aria-hidden="true">raízes<i>.</i></span><span class="rk-product-kind">{% if forloop.first %}Comunicação{% else %}Aulas práticas{% endif %}</span>
+          <div class="rk-product-art" aria-hidden="true">
+          {% if forloop.first %}
+            <span class="rk-product-number">60</span><i class="rk-message-bubble"></i><i class="rk-message-bubble rk-message-bubble--second"></i>
+          {% else %}
+            <div class="rk-video-frame"><img src="https://aws-assets.kiwify.com.br/1KsYkkgD0Xsl5Kw/img_0_terra-06_781aeb5f999044838eb4b9853ec43485.webp" width="637" height="900" loading="lazy" decoding="async" alt=""><span class="rk-video-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m9 5 10 7-10 7Z"/></svg></span><span class="rk-video-timeline"></span></div>
+          {% endif %}
+          </div>
+          <div class="rk-product-poster-title">{% if forloop.first %}<h3>60 mensagens<br>prontas.</h3><p>Comunicação administrativa<br>para a rotina do consultório.</p>{% else %}<h3>Raízes<br>na Prática.</h3><p>Demonstrações para personalizar<br>e usar os seus materiais.</p>{% endif %}</div>
+        </div>
+        <div class="rk-product-meta">{% if rk_owned %}<strong>Na sua coleção</strong><span>Acessar →</span>{% else %}<strong>R$ {{ rk_price }}</strong><span>{% if rk_url != blank %}Conhecer complemento ↗{% else %}Complemento opcional{% endif %}</span>{% endif %}</div>
+      </{{ rk_tag }}>
+    </article>
+  {% endfor %}
+    <article class="rk-product"><a class="rk-product-link" href="https://beatrizjardim.com.br/florescer-na-clinica/" target="_blank" rel="noopener">
+      <div class="rk-product-poster rk-product-poster--florescer"><span class="rk-product-kind">Formação</span><div class="rk-product-art" aria-hidden="true"><svg class="rk-flower" viewBox="0 0 300 260" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M150 245V132M150 204C85 204 52 167 56 145c42-4 79 13 94 59ZM150 181c65 0 98-37 94-59-42-4-79 13-94 59Z"/><g transform="translate(150 92)"><ellipse ry="69" rx="25" cy="-24"/><ellipse ry="69" rx="25" cy="-24" transform="rotate(60)"/><ellipse ry="69" rx="25" cy="-24" transform="rotate(120)"/><ellipse ry="69" rx="25" cy="-24" transform="rotate(180)"/><ellipse ry="69" rx="25" cy="-24" transform="rotate(240)"/><ellipse ry="69" rx="25" cy="-24" transform="rotate(300)"/><circle r="18" fill="currentColor" fill-opacity=".18"/></g></svg></div><div class="rk-product-poster-title"><h3>Florescer<br>na Clínica.</h3><p>Estrutura, posicionamento<br>e gestão para a sua clínica.</p></div></div><div class="rk-product-meta"><strong>Com Beatriz Jardim</strong><span>Conhecer a formação ↗</span></div>
+    </a></article>
+  </div>
+  <p class="rk-products-note">Produtos adquiridos separadamente. A Coleção Raízes reúne os documentos, as apresentações e as planilhas.</p>
+</section>

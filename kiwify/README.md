@@ -1,0 +1,31 @@
+# Tema web da Coleção Raízes na Kiwify
+
+Cópia editável do tema publicado em 03/11/2026 em https://alunos.beatrizjardim.com.br/.
+
+## Atualização
+
+O tema é aplicado no editor de código nativo da Kiwify. Esta pasta não é publicada pelo deploy do cPanel; o script de deploy continua usando apenas `public/`. Conteúdos, alunos e permissões permanecem na Kiwify. Nenhum link de entrega dos materiais está incluído aqui.
+
+- `theme/sections/modules.liquid`: catálogo vertical, CSS incorporado e vitrine dos complementos.
+- `theme/snippets/cards-item.liquid`: cartões com links e condições nativas de acesso.
+- `theme/templates/index.json`: configuração da página inicial.
+- `theme/assets/catalog.css` e `theme/snippets/products.liquid`: fontes isoladas das partes já incorporadas em `modules.liquid`; atualizar ambas as cópias ao editar.
+- Os demais arquivos preservam o banner, o login e a navegação personalizados anteriormente. `library.css` é o layout anterior, mantido como referência.
+
+## Oferta e acessos
+
+| Produto | Preço | Checkout |
+| --- | --- | --- |
+| Coleção Raízes | R$ 67 | https://pay.kiwify.com.br/JitQJnm |
+| 60 Mensagens Prontas | R$ 27 | https://pay.kiwify.com.br/hAfPyjA |
+| Raízes na Prática | R$ 47 | https://pay.kiwify.com.br/Oi9YlGK |
+
+A vitrine abre o curso quando o acesso está disponível e não expirou; caso contrário, abre seu checkout. Grupos nativos conferidos: cada produto libera somente seu próprio curso. O checkout principal mostra ambos os order bumps. Nenhuma compra de teste foi realizada.
+
+Florescer na Clínica: https://beatrizjardim.com.br/florescer-na-clinica/. A VSL na página de agradecimento e suas condições promocionais serão definidas na próxima etapa.
+
+## Verificação
+
+Renderização local em 1440, 900, 390 e 320 px, sem imagens quebradas ou transbordamento da página. Tema salvo e recarregado na Kiwify; navegação do catálogo para o módulo dos oito templates conferida. Módulos vazios são ocultados da vitrine sem excluir aulas ou publicar rascunhos. Personalização da página inicial e login para navegador; telas de aula e aplicativo instalado seguem as capacidades nativas da plataforma.
+
+Documentação: https://docs.kiwify.com.br/members-area/key-concepts/theme-architecture

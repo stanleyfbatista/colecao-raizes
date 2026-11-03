@@ -8,7 +8,7 @@ Os arquivos públicos estão em `public/`. Não há etapa de build. O cPanel usa
 
 `/login` encaminha para https://alunos.beatrizjardim.com.br/login, área de membros da Kiwify.
 
-Este repositório contém apenas a página pública e suas prévias visuais. Os arquivos editáveis e os links de entrega não fazem parte dele.
+Este repositório contém a página pública, suas prévias visuais e uma cópia do tema web da Kiwify em `kiwify/`. Os documentos editáveis do produto e seus links de entrega não fazem parte dele. A pasta `kiwify/` não é enviada à hospedagem pelo deploy.
 
 ## Estado da hospedagem em 03/11/2026
 

@@ -1,0 +1,50 @@
+{
+  "order": [
+    "M7IADU",
+    "pGdnwM",
+    "continue-watching"
+  ],
+  "sections": {
+    "M7IADU": {
+      "type": "banner",
+      "settings": {
+        "headline": "Sua prática, com raízes.",
+        "description": "Seus documentos, apresentações e planilhas, reunidos para você personalizar e organizar a sua rotina clínica."
+      },
+      "blocks": {
+        "d0uSst": {
+          "id": "d0uSst",
+          "type": "slide",
+          "settings": {
+            "banner_type": "image",
+            "mobile_image": "https://aws-assets.kiwify.com.br/EFwaPiOyEYyo05c/img_0_bannermobile-1_043b02eb809f4efc9f2ff329430d8bb3.jpg",
+            "desktop_image": "https://aws-assets.kiwify.com.br/EFwaPiOyEYyo05c/img_0_banner-4_fcf0f9b57ea548c2817ad36a05bdebae.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "d0uSst"
+      ]
+    },
+    "pGdnwM": {
+      "type": "modules",
+      "settings": {
+        "external_section_id": "pGdnwM",
+        "items_variant": "content_over",
+        "title": "Explore a sua coleção",
+        "items_layout": "portrait",
+        "course_id": "848eab7c-a238-4621-82bf-acae56f11952",
+        "messages_url": "https://pay.kiwify.com.br/hAfPyjA",
+        "practice_url": "https://pay.kiwify.com.br/Oi9YlGK"
+      }
+    },
+    "continue-watching": {
+      "type": "continue_watching",
+      "settings": {
+        "external_section_id": "continue-watching",
+        "items_variant": "content_over",
+        "margin_top": 20
+      }
+    }
+  }
+}
