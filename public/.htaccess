@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^login/?$ https://alunos.beatrizjardim.com.br/login [R=302,L,QSD]
+</IfModule>
