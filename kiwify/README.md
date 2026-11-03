@@ -39,3 +39,20 @@ As fotografias e o mockup são servidos por `public/assets/kiwify/`; publicar es
 ### Compatibilidade e entrega das imagens
 
 A Kiwify não renderiza controles `input`/`label` arbitrários no tema. Pausar/continuar usa links para âncoras locais e CSS `:target`, conferidos na área publicada. A hospedagem interrompeu conexões de imagens durante a verificação; o tema usa a cópia pública imutável do commit `757844b71157d112a9636fc30ddd2fc304d3dbc9` em `raw.githubusercontent.com/stanleyfbatista/colecao-raizes/.../public/assets/`. Os mesmos arquivos permanecem versionados e publicados no cPanel. Não há alteração de downloads ou permissões.
+
+## Player, conversa e bordas dos banners
+
+
+03/11/2026: banner limitado a 1440 px, com cantos de 24 px no desktop e 18 px no celular. A capa das 60 mensagens usa um painel de conversa desenhado em HTML/CSS, com exemplos administrativos de primeiro contato, confirmação e reagendamento; substitui o mockup de aparelho gerado anteriormente. São exemplos de uso, sem dados de pacientes.
+
+Raízes na Prática mantém a fotografia real da Beatriz, centralizada e com a cabeça inteira, dentro de um player ilustrativo. A barra percorre a tela em um ciclo de 18 segundos e fica estática quando o usuário solicita movimento reduzido. Não se trata de uma aula reproduzida: a capa continua levando ao curso ou checkout conforme o acesso nativo.
+
+Alterações incorporadas em `sections/banner.liquid` e `sections/modules.liquid`; fontes da vitrine em `snippets/products.liquid` e `assets/catalog.css`.
+
+Prévia Liquid conferida em 2056, 1440, 900, 390 e 320 px: imagens carregadas, sem transbordamento horizontal da página e sem corte interno das mensagens. A largura das capas móveis foi limitada à coluna para impedir sobreposição entre cartões. Progresso animado e modo de movimento reduzido verificados no navegador.
+
+O editor rejeitou a primeira tentativa desta revisão por tamanho de `sections/modules.liquid`. Estilos de composições aposentadas e espaços/comentários repetidos foram removidos; o arquivo passou de 29.575 para 24.474 bytes, preservando a renderização conferida.
+
+A renderização nativa adiciona elementos intermediários às imagens/ícones; os seletores do player e cabeçalho da conversa usam descendentes/classes específicas, em vez de depender de filhos diretos.
+
+Versão final salva na Kiwify e conferida visualmente, após recarregar `https://alunos.beatrizjardim.com.br/`: banner arredondado, três mensagens completas e fotografia centralizada no player. O editor confirmou Salvar desabilitado após a gravação.

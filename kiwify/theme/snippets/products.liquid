@@ -19,9 +19,16 @@
           <span class="rk-product-brand" aria-hidden="true">raízes<i>.</i></span><span class="rk-product-kind">{% if forloop.first %}Comunicação{% else %}Aulas práticas{% endif %}</span>
           <div class="rk-product-art" aria-hidden="true">
           {% if forloop.first %}
-            <img class="rk-whatsapp-mockup" src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/whatsapp-mockup.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+            <div class="rk-chat-preview">
+              <div class="rk-chat-header"><span class="rk-chat-avatar">BJ</span><div class="rk-chat-heading"><strong>Seu consultório</strong><span>Comunicação com cuidado</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8a4 4 0 0 1 4 4v5a4 4 0 0 1-4 4h-5l-5 3v-4a4 4 0 0 1-2-3V8a4 4 0 0 1 4-4Z"/><path d="M8 9h8m-8 4h5"/></svg></div>
+              <div class="rk-chat-messages">
+                <div class="rk-chat-bubble"><span class="rk-chat-category">PRIMEIRO CONTATO</span><p>Olá, [nome]! Vou te explicar como funciona o atendimento.</p><span class="rk-chat-check" aria-hidden="true">✓✓</span></div>
+                <div class="rk-chat-bubble rk-chat-bubble--green"><span class="rk-chat-category">CONFIRMAÇÃO</span><p>Confirmamos nosso encontro em [dia], às [hora]?</p><span class="rk-chat-check" aria-hidden="true">✓✓</span></div>
+                <div class="rk-chat-bubble rk-chat-bubble--last"><span class="rk-chat-category">REAGENDAMENTO</span><p>Precisa reagendar? Me avise para verificarmos outro horário.</p><span class="rk-chat-check" aria-hidden="true">✓✓</span></div>
+              </div>
+            </div>
           {% else %}
-            <div class="rk-class-laptop"><div class="rk-class-screen"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-2.webp" width="800" height="1200" loading="lazy" decoding="async" alt=""><span class="rk-class-name">Beatriz Jardim</span><span class="rk-class-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m9 5 10 7-10 7Z"/></svg></span><span class="rk-class-timeline"></span></div><div class="rk-class-base"></div></div>
+            <div class="rk-class-laptop"><div class="rk-class-screen"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-2.webp" width="800" height="1200" loading="lazy" decoding="async" alt=""><div class="rk-class-controls"><span class="rk-class-playing"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7Zm6 0h4v14h-4Z"/></svg></span><span class="rk-class-name">Beatriz Jardim</span><span class="rk-class-expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span><span class="rk-class-timeline"></span></div></div><div class="rk-class-base"></div></div>
           {% endif %}
           </div>
           <div class="rk-product-poster-title">{% if forloop.first %}<h3>60 mensagens<br>prontas.</h3><p>Comunicação administrativa<br>para a rotina do consultório.</p>{% else %}<h3>Raízes<br>na Prática.</h3><p>Demonstrações para personalizar<br>e usar os seus materiais.</p>{% endif %}</div>
