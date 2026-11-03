@@ -1,8 +1,8 @@
-/* Launch settings stay off until the real checkout and measurement property exist. */
+/* Public checkout. Measurement can be connected independently. */
 (() => {
  'use strict';
  const settings = Object.freeze({
-  checkoutUrl: '',
+  checkoutUrl: 'https://pay.kiwify.com.br/JitQJnm',
   measurementProvider: 'meta',
   measurementPending: true,
   experimentEnabled: false,
@@ -37,12 +37,23 @@
  try {
   const url = new URL(settings.checkoutUrl);
   if (url.protocol === 'https:') checkout = url.href;
- } catch (_) { /* No checkout: preserve the existing preview dialog. */ }
+ } catch (_) { /* Native checkout links remain available. */ }
  window.RaizesLaunch = Object.freeze({settings,variant,preview,active,checkout,track,
   getEvents:()=>structuredClone(events)});
  document.addEventListener('DOMContentLoaded',()=>{
   track('page_view',{page_title:document.title,page_location:location.origin+location.pathname});
   track('view_item',{currency:'BRL',value:67,items:[item]});
+  // Keep native links working without JavaScript; pass only campaign attribution.
+  const campaign = new URLSearchParams(location.search);
+  document.querySelectorAll('a[data-checkout]').forEach(link => {
+   const destination = new URL(link.href);
+   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'].forEach(key => {
+    const value = campaign.get(key);
+    if (value) destination.searchParams.set(key,value);
+   });
+   link.href = destination.href;
+   link.addEventListener('click',()=>track('checkout_click',{currency:'BRL',value:67,placement:link.closest('section')?.id||'closing'}));
+  });
   document.querySelectorAll('a[href="#comprar"],a[href="#templates"]').forEach(link=>link.addEventListener('click',()=>{
    track('collection_navigation',{destination:link.hash.slice(1),placement:link.closest('section')?.id||'closing'});
   }));

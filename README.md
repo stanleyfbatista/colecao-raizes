@@ -16,6 +16,12 @@ DNS e certificado Let’s Encrypt configurados; HTTPS obrigatório ativado no cP
 
 No tema Meridian, o AutoSSL fica em Segurança. O Git Version Control foi localizado no tema clássico, acessível por “Voltar para o tema clássico do cPanel”.
 
-## Configurações pendentes
+## Checkout e medição
 
-O checkout definitivo e o Meta Pixel ainda serão fornecidos pelo responsável. A configuração fica em `public/assets/raizes-terra/launch.js`. Até isso acontecer, os botões abrem o aviso existente de prévia e a página mantém `noindex,nofollow`.
+Os três botões de compra apontam para https://pay.kiwify.com.br/JitQJnm, oferta ativa de R$ 67. São links nativos que funcionam sem JavaScript; com JavaScript, os parâmetros de campanha são preservados. A página permite indexação e inclui canonical, Open Graph, robots.txt e sitemap.xml.
+
+Meta Pixel permanece pendente por decisão do responsável; nenhum rastreador externo foi instalado. A configuração fica em `public/assets/raizes-terra/launch.js`.
+
+## Ativos e desempenho
+
+A identidade e os documentos usam imagens locais. O logo oficial da Kiwify foi obtido de `https://kiwify.com.br/_astro/logo.0cuMVBav.png` e convertido em WebP sem perdas. A imagem inicial usa AVIF responsivo com fallback WebP. Manrope foi reduzida ao conjunto latino e convertida em WOFF2. Imagens abaixo da primeira dobra são carregadas sob demanda; animações respeitam movimento reduzido e pausam fora da tela.

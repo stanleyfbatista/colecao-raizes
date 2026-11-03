@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raizes.beatrizjardim.com.br/sitemap.xml

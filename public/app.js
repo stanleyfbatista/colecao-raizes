@@ -11,39 +11,6 @@ const templates = [
  {name:'Jardim Terra',text:'Areia, marrom e transparências suaves. Uma identidade orgânica que aproxima o visual do cuidado.',colors:['#f1f0ec','#b9ad98','#473e30']}
 ];
 
-// Only the offer uses a dialog. Product images remain part of the page.
-const offerDialog = document.querySelector('#offer-dialog');
-let offerTrigger = null;
-document.querySelectorAll('[data-open-offer]').forEach(button => button.addEventListener('click', () => {
- if (window.RaizesLaunch?.checkout) {
-  window.RaizesLaunch.track('checkout_click',{currency:'BRL',value:67,placement:'offer'});
-  location.assign(window.RaizesLaunch.checkout);
-  return;
- }
- window.RaizesLaunch?.track('offer_preview_click',{placement:'offer'});
- offerTrigger = button;
- offerDialog.showModal();
- document.body.classList.add('modal-open');
- updateAutoplay();
- syncDocumentWall();
-}));
-document.querySelector('.close-offer').addEventListener('click', () => offerDialog.close());
-document.querySelector('#explore-pack').addEventListener('click', () => {
- offerDialog.close();
- document.querySelector('#templates').scrollIntoView({behavior: reducedMotion.matches ? 'instant' : 'smooth'});
-});
-offerDialog.addEventListener('click', event => {
- if (event.target !== offerDialog) return;
- const r = offerDialog.getBoundingClientRect();
- if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) offerDialog.close();
-});
-offerDialog.addEventListener('close', () => {
- document.body.classList.remove('modal-open');
- offerTrigger?.focus({preventScroll:true});
- updateAutoplay();
- syncDocumentWall();
-});
-
 // Covers loop automatically. Arrows, thumbnails, keys and swipes reset the timer.
 const showcase = document.querySelector('.showcase');
 const carouselSection = document.querySelector('#templates');
@@ -90,7 +57,7 @@ function drawCarousel(index, manual = false) {
 function updateAutoplay() {
  clearTimeout(timer);
  timer = null;
- if (reducedMotion.matches || !carouselVisible || carouselInteracting || document.hidden || offerDialog.open) return;
+ if (reducedMotion.matches || !carouselVisible || carouselInteracting || document.hidden) return;
  timer = setTimeout(() => drawCarousel(active + 1), 5000);
 }
 thumbs.forEach(button => button.addEventListener('click', () => drawCarousel(Number(button.dataset.template),true)));
@@ -150,7 +117,7 @@ currentScene.append(...documentWall.children);
 documentWall.append(currentScene);
 
 function wallCanRun() {
- return wallVisible && !document.hidden && !reducedMotion.matches && !offerDialog.open;
+ return wallVisible && !document.hidden && !reducedMotion.matches;
 }
 async function buildDocumentScene(collection) {
  const scene = document.createElement('div');
@@ -252,7 +219,7 @@ let previewChanging = false;
 let preparedPreview = null;
 let currentPreview = previewStage.firstElementChild;
 function previewsCanRun() {
- return previewVisible && !document.hidden && !reducedMotion.matches && !offerDialog.open;
+ return previewVisible && !document.hidden && !reducedMotion.matches;
 }
 async function buildPreviewSet(index,round) {
  const collection = previewCollections[index];
@@ -330,8 +297,6 @@ if ('IntersectionObserver' in window) {
 }
 document.addEventListener('visibilitychange',syncPreviews);
 reducedMotion.addEventListener('change',syncPreviews);
-offerDialog.addEventListener('close',syncPreviews);
-offerDialog.addEventListener('toggle',syncPreviews);
 syncPreviews();
 
 // Repeated entries and exits follow the reading flow. No-JS content stays visible.
