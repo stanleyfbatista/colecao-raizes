@@ -238,8 +238,12 @@ html:not([data-hero="quantidade"]) .hero h1 { font-size:clamp(40px,3.65vw,53px);
 .intro-narrative .intro-emphasis { color:var(--ink); font-size:22px; line-height:1.5; letter-spacing:-.02em; margin:30px 0; }
 .payment-note { font-size:12px; }
 .payment-note em { font-style:italic; }
-.payment-platform { display:flex; align-items:center; justify-content:center; gap:9px; font-size:11px; color:#e1d5c2; margin-top:18px; line-height:1.4; }
-.payment-platform img { width:100px; height:auto; flex:none; }
+.payment-assurance { margin-top:20px; color:#cdbfa9; }
+.payment-assurance .payment-platform { display:flex; align-items:center; justify-content:center; gap:7px; margin:0; font-size:12px; color:inherit; line-height:1.5; }
+.payment-platform .payment-lock { width:15px; height:17px; flex:none; margin-right:1px; }
+.payment-platform .payment-logo { width:54px; height:auto; flex:none; }
+.payment-assurance .withdrawal-note { margin:17px auto 0; max-width:44ch; color:#bfb29e; font-size:10.5px; line-height:1.7; text-align:center; text-wrap:balance; }
+@media(max-width:360px) { .payment-assurance .payment-platform { font-size:11px; gap:6px; } .payment-platform .payment-logo { width:50px; } }
 .hero-art picture { display:block; }
 a,button,summary { touch-action:manipulation; }
 .faq-list a { text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }

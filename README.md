@@ -24,7 +24,7 @@ Meta Pixel permanece pendente por decisão do responsável; nenhum rastreador ex
 
 ## Ativos e desempenho
 
-A identidade e os documentos usam imagens locais. O logo oficial da Kiwify foi obtido de `https://kiwify.com.br/_astro/logo.0cuMVBav.png` e convertido em WebP sem perdas. A imagem inicial usa AVIF responsivo com fallback WebP. Manrope foi reduzida ao conjunto latino e convertida em WOFF2. Imagens abaixo da primeira dobra são carregadas sob demanda; animações respeitam movimento reduzido e pausam fora da tela.
+A identidade e os documentos usam imagens locais. O logo da Kiwify foi vetorizado em paths SVG a partir do arquivo oficial `https://kiwify.com.br/_astro/logo.0cuMVBav.png`, com cor adaptada à paleta da Raízes. O SVG não contém imagem raster embutida. A imagem inicial usa AVIF responsivo com fallback WebP. Manrope foi reduzida ao conjunto latino e convertida em WOFF2. Imagens abaixo da primeira dobra são carregadas sob demanda; animações respeitam movimento reduzido e pausam fora da tela.
 
 ## Validação de lançamento
 
