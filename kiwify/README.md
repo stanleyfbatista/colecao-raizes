@@ -29,3 +29,9 @@ Florescer na Clínica: https://beatrizjardim.com.br/florescer-na-clinica/. A VSL
 Renderização local em 1440, 900, 390 e 320 px, sem imagens quebradas ou transbordamento da página. Tema salvo e recarregado na Kiwify; navegação do catálogo para o módulo dos oito templates conferida. Módulos vazios são ocultados da vitrine sem excluir aulas ou publicar rascunhos. Personalização da página inicial e login para navegador; telas de aula e aplicativo instalado seguem as capacidades nativas da plataforma.
 
 Documentação: https://docs.kiwify.com.br/members-area/key-concepts/theme-architecture
+
+## Banners e capas — revisão de 03/11/2026
+
+Cinco banners em rotação a cada 9 segundos, fade em CSS, pausa acessível e modo de movimento reduzido. Fotos reais de Beatriz; no celular a fotografia fica acima do texto. Sem o botão Explorar a coleção. Capas atualizadas: retrato em Comece aqui, cinco templates em perspectiva, mockup de WhatsApp nas mensagens e foto da Bia em tela de aula no Raízes na Prática. Planilhas e capa do Florescer preservadas.
+
+As fotografias e o mockup são servidos por `public/assets/kiwify/`; publicar esses arquivos no cPanel antes de salvar o tema. A composição de aula usa um retrato, não uma captura de vídeo. O WhatsApp é uma ilustração criada com ImageGen, com mensagens fictícias administrativas.

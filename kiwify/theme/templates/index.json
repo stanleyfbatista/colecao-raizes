@@ -7,10 +7,7 @@
   "sections": {
     "M7IADU": {
       "type": "banner",
-      "settings": {
-        "headline": "Sua prática, com raízes.",
-        "description": "Seus documentos, apresentações e planilhas, reunidos para você personalizar e organizar a sua rotina clínica."
-      },
+      "settings": {},
       "blocks": {
         "d0uSst": {
           "id": "d0uSst",
