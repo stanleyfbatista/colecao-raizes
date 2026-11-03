@@ -12,7 +12,7 @@ Este repositório contém apenas a página pública e suas prévias visuais. Os 
 
 ## Estado da hospedagem em 03/11/2026
 
-DNS e certificado Let’s Encrypt configurados; HTTPS obrigatório ativado no cPanel. O repositório foi clonado pelo Git Version Control, mas a tarefa de deploy falha antes de executar o script, por erro interno no banco de histórico do cPanel (`table repositories already exists`). A publicação inicial foi feita copiando `public/`, inclusive `.htaccess`, pelo Gerenciador de Arquivos. O botão Deploy HEAD Commit depende de correção da hospedagem.
+DNS e certificado Let’s Encrypt configurados; HTTPS obrigatório ativado no cPanel. A publicação inicial usou o Gerenciador de Arquivos após uma falha interna no histórico de deploy. Na revisão de lançamento, o Git Version Control voltou a concluir o deploy normalmente: `6fc32c1`, registrado no painel às 13:56:16 de 03/11/2026. A versão publicada foi conferida no domínio, incluindo checkout e redirecionamento de login.
 
 No tema Meridian, o AutoSSL fica em Segurança. O Git Version Control foi localizado no tema clássico, acessível por “Voltar para o tema clássico do cPanel”.
 
@@ -25,3 +25,7 @@ Meta Pixel permanece pendente por decisão do responsável; nenhum rastreador ex
 ## Ativos e desempenho
 
 A identidade e os documentos usam imagens locais. O logo oficial da Kiwify foi obtido de `https://kiwify.com.br/_astro/logo.0cuMVBav.png` e convertido em WebP sem perdas. A imagem inicial usa AVIF responsivo com fallback WebP. Manrope foi reduzida ao conjunto latino e convertida em WOFF2. Imagens abaixo da primeira dobra são carregadas sob demanda; animações respeitam movimento reduzido e pausam fora da tela.
+
+## Validação de lançamento
+
+Revisão em 320, 390, 768 e 1440 px: sem overflow horizontal, imagens quebradas ou erros JavaScript. Três CTAs verificados, com e sem JavaScript, e atribuição de campanha preservada. Movimento reduzido, troca automática de identidade e repetição da animação 97 → 67 conferidos. HTML público entregue com Brotli/gzip e cache separado para fontes/imagens. Nenhuma compra real foi efetuada nos testes.
