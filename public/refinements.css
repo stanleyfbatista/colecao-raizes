@@ -324,3 +324,5 @@ html:not([data-hero="quantidade"]) .hero h1 { font-size:clamp(40px,3.65vw,53px);
  .closing h2 { font-size:31px; }
  .closing-copy { font-size:13px; }
 }
+
+.footer-contact{display:grid;gap:.45rem;font-size:.8rem}.footer-contact p{margin:0}.footer-contact a{color:inherit;text-underline-offset:3px}.footer-contact a:hover{text-decoration:underline}
