@@ -35,3 +35,7 @@ Documentação: https://docs.kiwify.com.br/members-area/key-concepts/theme-archi
 Cinco banners em rotação a cada 9 segundos, fade em CSS, pausa acessível e modo de movimento reduzido. Fotos reais de Beatriz; no celular a fotografia fica acima do texto. Sem o botão Explorar a coleção. Capas atualizadas: retrato em Comece aqui, cinco templates em perspectiva, mockup de WhatsApp nas mensagens e foto da Bia em tela de aula no Raízes na Prática. Planilhas e capa do Florescer preservadas.
 
 As fotografias e o mockup são servidos por `public/assets/kiwify/`; publicar esses arquivos no cPanel antes de salvar o tema. A composição de aula usa um retrato, não uma captura de vídeo. O WhatsApp é uma ilustração criada com ImageGen, com mensagens fictícias administrativas.
+
+### Compatibilidade e entrega das imagens
+
+A Kiwify não renderiza controles `input`/`label` arbitrários no tema. Pausar/continuar usa links para âncoras locais e CSS `:target`, conferidos na área publicada. A hospedagem interrompeu conexões de imagens durante a verificação; o tema usa a cópia pública imutável do commit `757844b71157d112a9636fc30ddd2fc304d3dbc9` em `raw.githubusercontent.com/stanleyfbatista/colecao-raizes/.../public/assets/`. Os mesmos arquivos permanecem versionados e publicados no cPanel. Não há alteração de downloads ou permissões.

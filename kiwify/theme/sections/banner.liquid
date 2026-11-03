@@ -1,27 +1,27 @@
 {% comment %}Raízes — banners editoriais. Rotação em CSS; não altera aulas ou permissões.{% endcomment %}
 <section id="section__{{ section.id }}" class="kiwi-section rk-welcome rk-rotator" data-kiwi-section-id="{{ section.id }}" role="region" aria-label="Boas-vindas e inspirações para sua prática">
- <input class="rk-banner-pause" type="checkbox" id="rk-banner-pause-{{ section.id }}" aria-label="Pausar rotação dos banners">
- <label class="rk-banner-control" for="rk-banner-pause-{{ section.id }}"><span class="rk-pause-label">Ⅱ <span>Pausar</span></span><span class="rk-resume-label">▷ <span>Continuar</span></span></label>
+ <span id="rk-banners-paused" class="rk-banner-target" aria-hidden="true"></span><span id="rk-banners-playing" class="rk-banner-target" aria-hidden="true"></span>
+ <div class="rk-banner-control"><a class="rk-pause-label" href="#rk-banners-paused" aria-label="Pausar rotação dos banners">Ⅱ <span>Pausar</span></a><a class="rk-resume-label" href="#rk-banners-playing" aria-label="Continuar rotação dos banners">▷ <span>Continuar</span></a></div>
  <div class="rk-banner-stage">
   <article class="rk-banner-slide rk-banner-slide--welcome" style="--rk-delay:0s" aria-label="1 de 5">
    <div class="rk-banner-copy"><p class="rk-banner-kicker">BEM-VINDA À SUA COLEÇÃO</p><h1>Sua prática,<br> <em>com raízes.</em></h1><p class="rk-banner-description">Seus documentos, apresentações e planilhas, reunidos para você personalizar e organizar a sua rotina clínica.</p><p class="rk-banner-signature">Uma coleção de Beatriz Jardim</p></div>
-   <div class="rk-banner-photo"><img src="https://raizes.beatrizjardim.com.br/assets/kiwify/beatriz-8.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="high"></div>
+   <div class="rk-banner-photo"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-8.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="high"></div>
   </article>
   <article class="rk-banner-slide rk-banner-slide--messages" style="--rk-delay:-36s" aria-label="2 de 5">
    <div class="rk-banner-copy"><p class="rk-banner-kicker">60 MENSAGENS PRONTAS</p><h2>Mais clareza nas conversas.<br> <em>Mais tempo para cuidar.</em></h2><p class="rk-banner-description">Primeiro contato, confirmações e reagendamentos: personalize a mensagem e siga com o seu dia.</p><p class="rk-banner-signature">Comunicação administrativa para o consultório</p></div>
-   <div class="rk-banner-photo"><img src="https://raizes.beatrizjardim.com.br/assets/kiwify/beatriz-4.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
+   <div class="rk-banner-photo"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-4.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
   </article>
   <article class="rk-banner-slide rk-banner-slide--florescer" style="--rk-delay:-27s" aria-label="3 de 5">
    <div class="rk-banner-copy"><p class="rk-banner-kicker">FLORESCER NA CLÍNICA</p><h2>Sua clínica pode crescer.<br> <em>E a sua vida também.</em></h2><p class="rk-banner-description">Estrutura, posicionamento e gestão para construir uma prática sustentável, com a Filosofia Jardim.</p><p class="rk-banner-signature">Uma formação com Beatriz Jardim</p></div>
-   <div class="rk-banner-photo"><img src="https://raizes.beatrizjardim.com.br/assets/kiwify/beatriz-12.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
+   <div class="rk-banner-photo"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-12.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
   </article>
   <article class="rk-banner-slide rk-banner-slide--vocation" style="--rk-delay:-18s" aria-label="4 de 5">
    <div class="rk-banner-copy"><p class="rk-banner-kicker">FILOSOFIA JARDIM</p><h2>Cuidar da sua clínica<br> é <em>honrar sua vocação.</em></h2><p class="rk-banner-description">Organizar processos e fazer escolhas conscientes abre espaço para exercer a psicologia com mais presença.</p><p class="rk-banner-signature">Cultive a prática que faz sentido para você</p></div>
-   <div class="rk-banner-photo"><img src="https://raizes.beatrizjardim.com.br/assets/kiwify/beatriz-9.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
+   <div class="rk-banner-photo"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-9.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
   </article>
   <article class="rk-banner-slide rk-banner-slide--living" style="--rk-delay:-9s" aria-label="5 de 5">
    <div class="rk-banner-copy"><p class="rk-banner-kicker">VIVER BEM DA CLÍNICA</p><h2>Seu trabalho merece valor.<br> <em>Sua vida, espaço.</em></h2><p class="rk-banner-description">Uma clínica financeiramente sustentável começa com clareza sobre seus números, seus limites e a vida que você quer construir.</p><p class="rk-banner-signature">Prosperar também é ter tempo para viver</p></div>
-   <div class="rk-banner-photo"><img src="https://raizes.beatrizjardim.com.br/assets/kiwify/beatriz-50.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
+   <div class="rk-banner-photo"><img src="https://raw.githubusercontent.com/stanleyfbatista/colecao-raizes/757844b71157d112a9636fc30ddd2fc304d3dbc9/public/assets/kiwify/beatriz-50.webp" width="800" height="1200" alt="Beatriz Jardim" loading="eager" decoding="async" fetchpriority="low"></div>
   </article>
  </div>
  <div class="rk-banner-indicators" aria-hidden="true"><i style="--rk-delay:0s"></i><i style="--rk-delay:-36s"></i><i style="--rk-delay:-27s"></i><i style="--rk-delay:-18s"></i><i style="--rk-delay:-9s"></i></div>
@@ -41,16 +41,18 @@
 .rk-banner-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#e8e0ce22,transparent 40%)}
 .rk-banner-photo img{display:block;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 30%}
 .rk-banner-slide--messages .rk-banner-photo img{object-position:50% 44%}.rk-banner-slide--living .rk-banner-photo img{object-position:50% 35%}
-.rk-banner-pause{position:absolute;bottom:20px;right:30px;width:76px;height:30px;opacity:0;z-index:6;cursor:pointer}
-.rk-banner-control{position:absolute;bottom:20px;right:30px;z-index:5;display:flex;align-items:center;justify-content:center;gap:8px;width:76px;height:30px;border:1px solid #fff6;background:#f7f3e8e6;border-radius:30px;color:#514a3d!important;font:11px Manrope,sans-serif;cursor:pointer}
-.rk-banner-control span span{margin-left:4px}.rk-resume-label{display:none}.rk-banner-pause:checked+.rk-banner-control .rk-pause-label{display:none}.rk-banner-pause:checked+.rk-banner-control .rk-resume-label{display:inline}.rk-banner-pause:focus-visible+.rk-banner-control{outline:2px solid #435340;outline-offset:4px}
-.rk-banner-pause:checked~.rk-banner-stage .rk-banner-slide,.rk-banner-pause:checked~.rk-banner-indicators i{animation-play-state:paused}
+.rk-banner-target{position:absolute;inset:0 auto auto 0;width:1px;height:1px;pointer-events:none}
+.rk-banner-control{position:absolute;bottom:20px;right:30px;z-index:5;display:flex;align-items:center;justify-content:center;width:76px;height:30px;border:1px solid #fff6;background:#f7f3e8e6;border-radius:30px;font:11px Manrope,sans-serif}
+.rk-banner-control a{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;height:100%;color:#514a3d!important;text-decoration:none!important;border-radius:inherit}.rk-banner-control .rk-resume-label{display:none}
+.rk-banner-control a:focus-visible{outline:2px solid #435340;outline-offset:4px}
+.rk-rotator:has(#rk-banners-paused:target) .rk-pause-label{display:none}.rk-rotator:has(#rk-banners-paused:target) .rk-resume-label{display:flex}
+.rk-rotator:has(#rk-banners-paused:target) .rk-banner-slide,.rk-rotator:has(#rk-banners-paused:target) .rk-banner-indicators i{animation-play-state:paused}
 .rk-banner-indicators{display:flex;gap:6px;position:absolute;left:clamp(24px,4.3vw,64px);bottom:22px;z-index:4}.rk-banner-indicators i{display:block;width:22px;height:2px;background:#594d3e;opacity:.18;animation:rk-banner-dot 45s linear infinite;animation-delay:var(--rk-delay)}
 @keyframes rk-banner-cycle{0%,16%{opacity:1;visibility:visible}20%,96%{opacity:0;visibility:hidden}100%{opacity:1;visibility:visible}}
 @keyframes rk-banner-dot{0%,16%{opacity:.85}20%,96%{opacity:.18}100%{opacity:.85}}
 @media(min-width:1441px){.rk-banner-indicators{left:max(64px,calc((100% - 1312px)/2))}}
-@media(max-width:767px){.rk-banner-stage,.rk-banner-slide{min-height:560px}.rk-banner-slide{display:flex;align-items:flex-end}.rk-banner-photo{width:100%;height:300px;inset:0 0 auto;mask-image:linear-gradient(#000 55%,transparent);-webkit-mask-image:linear-gradient(#000 55%,transparent)}.rk-banner-photo img{object-position:50% 25%}.rk-banner-copy{align-self:flex-end;padding:280px 24px 54px;max-width:100%}.rk-banner-copy h1,.rk-banner-copy h2{font-size:31px!important;max-width:380px}.rk-banner-copy br{display:initial}.rk-banner-kicker{font-size:9px!important;margin-bottom:12px!important}.rk-banner-description{font-size:12px!important;line-height:1.65!important;margin-top:14px!important;max-width:350px}.rk-banner-signature{font-size:9px!important;margin-top:15px!important}.rk-banner-control,.rk-banner-pause{bottom:17px;right:22px}.rk-banner-indicators{bottom:28px}}
-@media(prefers-reduced-motion:reduce){.rk-banner-slide,.rk-banner-indicators i{animation:none!important}.rk-banner-slide{display:none!important}.rk-banner-slide:first-child{display:grid!important;opacity:1;visibility:visible}.rk-banner-pause,.rk-banner-control,.rk-banner-indicators{display:none!important}@media(max-width:767px){.rk-banner-slide:first-child{display:flex!important}}}
+@media(max-width:767px){.rk-banner-stage,.rk-banner-slide{min-height:560px}.rk-banner-slide{display:flex;align-items:flex-end}.rk-banner-photo{width:100%;height:300px;inset:0 0 auto;mask-image:linear-gradient(#000 55%,transparent);-webkit-mask-image:linear-gradient(#000 55%,transparent)}.rk-banner-photo img{object-position:50% 25%}.rk-banner-copy{align-self:flex-end;padding:280px 24px 54px;max-width:100%}.rk-banner-copy h1,.rk-banner-copy h2{font-size:31px!important;max-width:380px}.rk-banner-copy br{display:initial}.rk-banner-kicker{font-size:9px!important;margin-bottom:12px!important}.rk-banner-description{font-size:12px!important;line-height:1.65!important;margin-top:14px!important;max-width:350px}.rk-banner-signature{font-size:9px!important;margin-top:15px!important}.rk-banner-control{bottom:17px;right:22px}.rk-banner-indicators{bottom:28px}}
+@media(prefers-reduced-motion:reduce){.rk-banner-slide,.rk-banner-indicators i{animation:none!important}.rk-banner-slide{display:none!important}.rk-banner-slide:first-child{display:grid!important;opacity:1;visibility:visible}.rk-banner-control,.rk-banner-indicators{display:none!important}@media(max-width:767px){.rk-banner-slide:first-child{display:flex!important}}}
 </style>
 {% schema %}
 {"name":"Banners Raízes","settings":[],"presets":[{"name":"Banners Raízes"}]}
