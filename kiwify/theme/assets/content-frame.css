@@ -1,0 +1,9 @@
+/* Shared content frame: header, banners, catalogue and native continuation. */
+body:has(.rk-welcome){--rk-page-gutter:32px;--rk-content-width:min(1312px,calc(100vw - var(--rk-page-gutter) * 2))}
+body:has(.rk-welcome) #club__content{width:100%!important;max-width:none!important;margin:0!important;padding-inline:0!important;border-radius:0;scrollbar-gutter:stable both-edges}
+body:has(.rk-welcome) .rk-rotator{box-sizing:border-box;width:var(--rk-content-width)!important;max-width:none!important;margin-inline:auto!important}
+body:has(.rk-welcome) .rk-modules.content-section{padding-inline:0!important}
+body:has(.rk-welcome) .rk-library-inner{width:var(--rk-content-width)!important;max-width:none!important;margin-inline:auto!important}
+body:has(.rk-welcome) .content-section--continue-watching{box-sizing:border-box;width:var(--rk-content-width)!important;max-width:none!important;margin-inline:auto!important;padding-inline:0!important}
+@media(min-width:768px){body:has(.rk-welcome) #club__sidenav{box-sizing:border-box;width:var(--rk-content-width)!important;max-width:none!important;margin:16px auto 12px!important}}
+@media(max-width:767px){body:has(.rk-welcome){--rk-page-gutter:20px}body:has(.rk-welcome) #club__bottom_nav{box-sizing:border-box;width:var(--rk-content-width)!important;left:50%!important;right:auto!important;transform:translateX(-50%)}body:has(.rk-welcome) .rk-banner-copy{padding-inline:24px}body:has(.rk-welcome) .rk-banner-indicators{left:24px}}

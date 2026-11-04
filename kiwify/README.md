@@ -56,3 +56,13 @@ O editor rejeitou a primeira tentativa desta revisão por tamanho de `sections/m
 A renderização nativa adiciona elementos intermediários às imagens/ícones; os seletores do player e cabeçalho da conversa usam descendentes/classes específicas, em vez de depender de filhos diretos.
 
 Versão final salva na Kiwify e conferida visualmente, após recarregar `https://alunos.beatrizjardim.com.br/`: banner arredondado, três mensagens completas e fotografia centralizada no player. O editor confirmou Salvar desabilitado após a gravação.
+
+## Alinhamento central — 03/11/2026
+
+Preparado localmente; **ainda não aplicado na Kiwify**, pois o controle do navegador ficou indisponível.
+
+Cabeçalho, banner, acervo e continuação usam uma largura comum de até 1.312 px. Margens: 32 px no desktop e 20 px no celular; o dock móvel acompanha as mesmas laterais. O espaço da barra de rolagem é reservado dos dois lados para impedir deslocamento entre cabeçalho e conteúdo.
+
+A fonte é `theme/assets/content-frame.css`, incorporada ao fim do estilo em `theme/sections/banner.liquid`. Para aplicar este ajuste ao Raízes basta substituir **sections/banner.liquid**; não foi necessário mexer no cadastro, catálogo, login, permissões ou no CSS global. Backup: `backups/2026-11-04-pre-alinhamento/theme/`.
+
+Prévia atual: `preview/catalog.html`. O tema do Florescer segue no repositório separado `florescer-na-clinica/kiwify/`, com banners e capas próprios. A validação final na Kiwify permanece pendente.
