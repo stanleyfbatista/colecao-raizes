@@ -29,3 +29,13 @@ A identidade e os documentos usam imagens locais. O logo da Kiwify foi vetorizad
 ## Validação de lançamento
 
 Revisão em 320, 390, 768 e 1440 px: sem overflow horizontal, imagens quebradas ou erros JavaScript. Três CTAs verificados, com e sem JavaScript, e atribuição de campanha preservada. Movimento reduzido, troca automática de identidade e repetição da animação 97 → 67 conferidos. HTML público entregue com Brotli/gzip e cache separado para fontes/imagens. Nenhuma compra real foi efetuada nos testes.
+
+## Cloudflare Pages (migração iniciada em 06/11/2026)
+
+A branch `producao-cloudflare` adapta a versão `4c54ed0` do GitHub para o projeto `beatriz-lp-raizes`. A origem é `public/`; não há build de framework. Execute `python3 deploy/build-cloudflare.py` e publique o ZIP gerado em Cloudflare Pages por Direct Upload. A pasta `kiwify/`, os arquivos ocultos e a configuração Apache `.htaccess` não entram no pacote.
+
+A integração automática GitHub → Cloudflare não foi conectada. Um push neste repositório sozinho não publica o site. Direct Upload usa o painel Cloudflare ou Wrangler já autorizado; nunca publique a raiz inteira do repositório.
+
+`_headers` mantém os cabeçalhos de segurança e revalidação; `404.html` impede que URLs inexistentes virem uma falsa página inicial. O Worker é acionado somente em `/login` e `/login/`, retorna o mesmo 302 da hospedagem antiga e descarta a query, encaminhando para `https://alunos.beatrizjardim.com.br/login`. Os demais arquivos são estáticos. Checkout, preços, conteúdo comercial e parâmetros de campanha não foram alterados.
+
+O domínio de prévia é https://beatriz-lp-raizes.pages.dev/. Em 06/11/2026, na GoDaddy, somente `raizes` foi alterado de A `107.150.167.230` para CNAME `beatriz-lp-raizes.pages.dev`, mantendo o TTL de 600 segundos. A ativação final e o certificado estão em validação pela Cloudflare. Não alterar nameservers, MX, `mail`, `alunos`, Florescer ou o domínio principal como parte desta migração.
